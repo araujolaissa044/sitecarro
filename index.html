@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AutoLux - Concessionária</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            🚗 AutoLux
+        </div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#carros">Carros</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner" id="inicio">
+        <div class="banner-texto">
+            <p class="pequeno">SUA PRÓXIMA EXPERIÊNCIA</p>
+
+            <h1>
+                Encontre o carro<br>
+                dos seus sonhos.
+            </h1>
+
+            <p>
+                Qualidade, conforto e tecnologia
+                para você chegar mais longe.
+            </p>
+
+            <a href="#carros" class="botao">
+                Ver carros
+            </a>
+        </div>
+    </section>
+
+
+    <!-- CARROS -->
+    <section class="carros" id="carros">
+
+        <div class="titulo">
+            <p>VEÍCULOS EM DESTAQUE</p>
+            <h2>Escolha o seu próximo carro</h2>
+        </div>
+
+
+        <div class="cards">
+
+            <!-- CARRO 1 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=900&q=80"
+                    alt="Carro esportivo"
+                >
+
+                <div class="card-conteudo">
+                    <span>2025</span>
+
+                    <h3>Ford Mustang</h3>
+
+                    <p>
+                        Esportivo • Automático • Gasolina
+                    </p>
+
+                    <h4>R$ 459.990</h4>
+
+                    <button onclick="verCarro('Ford Mustang')">
+                        Ver detalhes
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- CARRO 2 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80"
+                    alt="Carro BMW"
+                >
+
+                <div class="card-conteudo">
+                    <span>2025</span>
+
+                    <h3>BMW Série 3</h3>
+
+                    <p>
+                        Sedan • Automático • Flex
+                    </p>
+
+                    <h4>R$ 389.990</h4>
+
+                    <button onclick="verCarro('BMW Série 3')">
+                        Ver detalhes
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- CARRO 3 -->
+            <div class="card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80"
+                    alt="Carro Mercedes"
+                >
+
+                <div class="card-conteudo">
+                    <span>2025</span>
+
+                    <h3>Mercedes-Benz</h3>
+
+                    <p>
+                        Luxo • Automático • Híbrido
+                    </p>
+
+                    <h4>R$ 529.990</h4>
+
+                    <button onclick="verCarro('Mercedes-Benz')">
+                        Ver detalhes
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- DETALHES -->
+    <section class="detalhes">
+
+        <div class="detalhes-imagem">
+            <img
+                src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=80"
+                alt="Carro de luxo"
+            >
+        </div>
+
+        <div class="detalhes-texto">
+
+            <p class="pequeno">POR QUE ESCOLHER A AUTOLUX?</p>
+
+            <h2>
+                Muito mais que um carro.
+                Uma experiência.
+            </h2>
+
+            <p>
+                Na AutoLux, trabalhamos para oferecer os melhores
+                veículos, atendimento de qualidade e segurança
+                para nossos clientes.
+            </p>
+
+            <div class="beneficios">
+
+                <div>
+                    <strong>✓</strong>
+                    <p>Carros revisados</p>
+                </div>
+
+                <div>
+                    <strong>✓</strong>
+                    <p>Garantia de qualidade</p>
+                </div>
+
+                <div>
+                    <strong>✓</strong>
+                    <p>Atendimento especializado</p>
+                </div>
+
+                <div>
+                    <strong>✓</strong>
+                    <p>Financiamento facilitado</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SOBRE A EMPRESA -->
+    <section class="sobre" id="sobre">
+
+        <div>
+            <p class="pequeno">SOBRE NÓS</p>
+
+            <h2>
+                A AutoLux é feita
+                para quem ama carros.
+            </h2>
+
+            <p>
+                Somos uma concessionária virtual especializada
+                em veículos modernos, oferecendo uma experiência
+                simples e segura para você encontrar seu próximo carro.
+            </p>
+
+            <p>
+                Nosso objetivo é unir tecnologia, qualidade e
+                atendimento para tornar sua escolha muito mais fácil.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+
+        <h2>Encontrou seu carro?</h2>
+
+        <p>
+            Entre em contato com nossa equipe.
+        </p>
+
+        <button onclick="contato()">
+            Falar com um vendedor
+        </button>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="logo">
+            🚗 AutoLux
+        </div>
+
+        <p>
+            © 2026 AutoLux. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
